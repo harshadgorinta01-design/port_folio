@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Tags for SEO & Accessibility -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio website showcasing professional skills, projects, and experience. Explore my work in web development, full-stack applications, and innovative solutions.">
+    <meta name="keywords" content="portfolio, developer, web development, full-stack, HTML, CSS, JavaScript, Java, SQL">
+    <meta name="author" content="Your Name">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Tags for Social Media -->
+    <meta property="og:title" content="Personal Portfolio - Web Developer">
+    <meta property="og:description" content="Explore my professional portfolio and projects">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630">
+    <meta property="og:url" content="https://yourportfolio.com">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Personal Portfolio">
+    <meta name="twitter:description" content="Explore my professional portfolio and projects">
+    <meta name="twitter:image" content="https://via.placeholder.com/1200x630">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://yourportfolio.com">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <title>Personal Portfolio - Web Developer & Full Stack Developer</title>
+
+    <style>
+        /* ============================================
+           PORTFOLIO WEBSITE - PROFESSIONAL STYLING
+           ============================================ */
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+    --primary-color: #0a0014;
+    --secondary-color: #9333ea;
+    --accent-color: #c084fc;
+    --light-bg: #10051c;
+    --text-color: #ffffff;
+    --text-light: #d8c7ef;
+    --white: #ffffff;
+    --border-radius: 16px;
+    --transition: all 0.3s ease;
+}
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #ffffff;
+    background: linear-gradient(
+        135deg,
+        #050505,
+        #10051c,
+        #1e0733
+    );
+    min-height: 100vh;
+}
+
+        /* ============================================
+           NAVIGATION BAR
+           ============================================ */
+
+        .navbar {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--white);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .logo:hover {
+            color: #fff3cd;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            padding: 0.5rem 1rem;
+            border-radius: var(--border-radius);
+        }
+
+        .nav-link:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            color: #fff3cd;
+        }
+
+        /* ============================================
+           HERO SECTION
+           ============================================ */
+
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: var(--white);
+            padding: 6rem 2rem;
+            text-align: center;
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid var(--white);
+            margin-bottom: 2rem;
+            object-fit: cover;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: var(--transition);
+        }
+
+        .profile-img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .tagline {
+            font-size: 1.3rem;
+            color: #fff3cd;
+            font-weight: 300;
+        }
+
+        /* ============================================
+           SECTIONS
+           ============================================ */
+
+        .section {
+            padding: 4rem 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--primary-color);
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: var(--secondary-color);
+            border-radius: 2px;
+        }
+
+        /* About Section */
+        .about-section {
+            background-color: var(--white);
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-light);
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        /* Education Section */
+        .education-section {
+            background-color: var(--light-bg);
+        }
+
+        .education-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .education-item {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+            border-left: 4px solid var(--secondary-color);
+        }
+
+        .education-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .education-item h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .education-detail {
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Skills Section */
+        .skills-section {
+            background-color: var(--white);
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .skill-card {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: var(--white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+
+        .skill-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(52, 152, 219, 0.3);
+        }
+
+        .skill-card h3 {
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+            padding-bottom: 0.5rem;
+        }
+
+        .skill-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .skill-card li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .skill-card li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+            color: #fff3cd;
+        }
+
+        /* Projects Section */
+        .projects-section {
+            background-color: var(--light-bg);
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+            border-top: 4px solid var(--accent-color);
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .project-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .project-card p {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .project-tech {
+            color: var(--secondary-color);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* Hobbies Section */
+        .hobbies-section {
+            background-color: var(--white);
+        }
+
+        .hobbies-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .hobby-item {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: var(--white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .hobby-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        /* ============================================
+           FOOTER / CONTACT SECTION
+           ============================================ */
+
+        .footer {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: var(--white);
+            padding: 4rem 2rem 2rem;
+            text-align: center;
+        }
+
+        .footer .section-title {
+            color: var(--white);
+        }
+
+        .footer .section-title::after {
+            background-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .contact-intro {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            color: #fff3cd;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            background-color: rgba(255, 255, 255, 0.2);
+            color: var(--white);
+            padding: 1rem 2rem;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+
+        .contact-item:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+            border-color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .footer-text {
+            color: rgba(255, 255, 255, 0.7);
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+
+        /* Contact Form Section */
+        .contact-form-section {
+            background-color: var(--light-bg);
+        }
+
+        .form-intro {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            color: var(--text-light);
+            text-align: center;
+        }
+
+        .contact-form {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group input[type="tel"],
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid #dfe4ea;
+            border-radius: var(--border-radius);
+            outline: none;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-group input[type="text"]:focus,
+        .form-group input[type="email"]:focus,
+        .form-group input[type="tel"]:focus,
+        .form-group textarea:focus {
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.12);
+        }
+
+        .form-group input[type="text"]::placeholder,
+        .form-group input[type="email"]::placeholder,
+        .form-group input[type="tel"]::placeholder,
+        .form-group textarea::placeholder {
+            color: #a5b1c2;
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .form-group.checkbox {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .form-group.checkbox input[type="checkbox"] {
+            width: auto;
+            margin: 0;
+        }
+
+        .form-group.checkbox label {
+            margin: 0;
+            font-weight: 500;
+            color: var(--text-color);
+        }
+
+        .char-count {
+            display: block;
+            margin-top: 0.5rem;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .error-message {
+            display: block;
+            margin-top: 0.5rem;
+            color: var(--accent-color);
+            font-size: 0.9rem;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, var(--accent-color) 100%);
+            color: var(--white);
+            border: none;
+            border-radius: var(--border-radius);
+            padding: 1rem 2rem;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(52, 152, 219, 0.3);
+        }
+
+        .submit-btn:active {
+            transform: translateY(0);
+        }
+
+        .submit-btn:disabled {
+            background: #95a5a6;
+            cursor: not-allowed;
+        }
+
+        .form-status {
+            margin-top: 1rem;
+            font-size: 1rem;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .form-status.success {
+            color: #27ae60;
+        }
+
+        .form-status.error {
+            color: var(--accent-color);
+        }
+
+        /* ============================================
+           JAVASCRIPT-ENHANCED STYLES
+           ============================================ */
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .fade-in-visible {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, var(--secondary-color) 0%, var(--accent-color) 100%);
+            color: var(--white);
+            border: none;
+            padding: 12px 18px;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            display: none;
+            z-index: 999;
+            box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+            transition: var(--transition);
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Dark Mode Styles */
+        .dark-mode-toggle {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.3rem;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            transition: var(--transition);
+            z-index: 1000;
+        }
+
+        .dark-mode-toggle:hover {
+            transform: translateY(-2px);
+        }
+
+        .dark-mode {
+            background-color: #121212;
+            color: #eaeaea;
+        }
+
+        .dark-mode .navbar {
+            background: #1f2833;
+        }
+
+        .dark-mode .section {
+            background-color: #181818;
+        }
+
+        .dark-mode .about-section,
+        .dark-mode .skills-section,
+        .dark-mode .hobbies-section {
+            background-color: #1a1a1a;
+        }
+
+        .dark-mode .education-section,
+        .dark-mode .projects-section {
+            background-color: #121212;
+        }
+
+        .dark-mode .education-item,
+        .dark-mode .project-card {
+            background-color: #1f2933;
+        }
+
+        .dark-mode .about-text,
+        .dark-mode .education-detail,
+        .dark-mode .project-card p {
+            color: #cbd5e1;
+        }
+
+        .dark-mode .section-title {
+            color: #ffffff;
+        }
+
+        .dark-mode .footer {
+            background: #1b2733;
+        }
+
+        .nav-link.active {
+            background-color: rgba(255, 255, 255, 0.25);
+        }
+
+        .skills-container {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .skill-bar {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .skill-name {
+            font-weight: 600;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 12px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.15);
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.85);
+            width: 0;
+        }
+
+        @keyframes slideInLeft {
+            from {
+                transform: translateX(-30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                transform: translateX(30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes scaleIn {
+            from {
+                transform: scale(0.95);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                gap: 1rem;
+            }
+
+            .hero {
+                padding: 3rem 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .profile-img {
+                width: 100px;
+                height: 100px;
+            }
+
+            .section {
+                padding: 2rem 1rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .contact-links {
+                gap: 1rem;
+            }
+
+            .contact-item {
+                padding: 0.8rem 1.5rem;
+                font-size: 0.9rem;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .nav-menu {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+
+            .tagline {
+                font-size: 1rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .hero-content {
+                padding: 1rem;
+            }
+        }
+        /* ===== MODERN PURPLE & BLACK THEME ===== */
+
+.navbar {
+    background: rgba(10, 0, 20, 0.95);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #9333ea;
+}
+
+.logo {
+    color: #c084fc;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #9333ea;
+    color: white;
+}
+
+.hero {
+    background: linear-gradient(
+        135deg, #050505, #18052e, #4c1d95
+    );
+    padding: 7rem 2rem;
+}
+
+.hero h1 {
+    color: #ffffff;
+    text-shadow: 0 0 20px #9333ea;
+}
+
+.tagline {
+    color: #d8b4fe;
+}
+
+.profile-img {
+    border: 4px solid #c084fc;
+    box-shadow: 0 0 30px #9333ea;
+}
+
+.about-section,
+.skills-section,
+.hobbies-section {
+    background: #10051c;
+}
+
+.education-section,
+.projects-section,
+.contact-form-section {
+    background: #08040f;
+}
+
+.section-title {
+    color: #c084fc;
+}
+
+.section-title::after {
+    background: linear-gradient(
+        90deg, #9333ea, #e879f9
+    );
+}
+
+.education-item,
+.project-card,
+.contact-form {
+    background: #1b102b;
+    color: #ffffff;
+    border: 1px solid #4c1d95;
+    box-shadow: 0 5px 20px rgba(147, 51, 234, 0.2);
+}
+
+.education-item h3,
+.project-card h3,
+.form-group label {
+    color: #c084fc;
+}
+
+.about-text,
+.education-detail,
+.project-card p,
+.form-intro,
+.char-count {
+    color: #e9d5ff;
+}
+
+.skill-card,
+.hobby-item {
+    background: linear-gradient(
+        135deg, #1e0733, #581c87, #7e22ce
+    );
+    color: white;
+    border: 1px solid #9333ea;
+}
+
+.education-item:hover,
+.project-card:hover,
+.skill-card:hover,
+.hobby-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.5);
+}
+
+.project-tech {
+    color: #d8b4fe;
+}
+
+.form-group input,
+.form-group textarea {
+    background: #10051c;
+    color: white;
+    border: 1px solid #9333ea;
+}
+
+.submit-btn,
+.back-to-top {
+    background: linear-gradient(
+        135deg, #7e22ce, #c026d3
+    );
+    color: white;
+}
+
+.footer {
+    background: linear-gradient(
+        135deg, #050505, #2e1065
+    );
+}
+
+.contact-item {
+    background: #4c1d95;
+    color: white;
+}
+
+.dark-mode-toggle {
+    display: none;
+}
+    </style>
+</head>
+<body>
+    
+<!-- Navigation Bar -->
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">Portfolio</a>
+
+        <ul class="nav-menu">
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="education.html" class="nav-link">Education</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile-img">
+            <h1><h1>Hi, I'm Harshad Gorinta</h1></h1>
+            <p class="tagline">CSE Student | Web Developer | Python Developer</p>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <p class="about-text">
+                I'm a passionate developer with expertise in web development, full-stack applications, 
+                and problem-solving. I enjoy building user-friendly applications and continuously learning 
+                new technologies to enhance my skills.
+            </p>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education-section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-list">
+                <div class="education-item">
+                    <h3>Bachelor of Engineering</h3>
+                    <p class="education-detail"><strong>GPA:</strong> 7.5/10</p>
+                    <p class="education-detail"><strong>Field:</strong> Computer Science</p>
+                </div>
+                <div class="education-item">
+                    <h3>Inter</h3>
+                    <p class="education-detail"><strong>Percentage:</strong> 75%</p>
+                </div>
+                <div class="education-item">
+                    <h3>10<sup>th</sup> Grade</h3>
+                    <p class="education-detail"><strong>CGPA:</strong> 10/10</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Backend</h3>
+                    <ul>
+                        <li>Java</li>
+                        <li>SQL</li>
+                        <li>Database Design</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Tools & Platforms</h3>
+                    <ul>
+                        <li>Git</li>
+                        <li>VS Code</li>
+                        <li>Databases</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Project 1</h3>
+                    <p>Description of your first project. Mention the technologies used and key features.</p>
+                    <p class="project-tech"><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+                </div>
+                <div class="project-card">
+                    <h3>Project 2</h3>
+                    <p>Description of your second project. Highlight your contributions and impact.</p>
+                    <p class="project-tech"><strong>Tech:</strong> Java, SQL, Backend</p>
+                </div>
+                <div class="project-card">
+                    <h3>Project 3</h3>
+                    <p>Description of your third project. Focus on problem-solving and innovation.</p>
+                    <p class="project-tech"><strong>Tech:</strong> Full Stack Development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section class="section hobbies-section">
+        <div class="container">
+            <h2 class="section-title">Hobbies & Interests</h2>
+            <div class="hobbies-list">
+                <div class="hobby-item">🎵 Listening to Music</div>
+                <div class="hobby-item">🎬 Watching Movies</div>
+                <div class="hobby-item">💻 Coding & Learning</div>
+                <div class="hobby-item">🌍 Exploring New Technologies</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="section contact-form-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="form-intro">Have a question or want to work together? Fill out the form below and I'll get back to you as soon as possible.</p>
+            
+            <form class="contact-form" id="contactForm" name="contactForm" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    <span class="error-message" id="nameError"></span>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number (Optional)</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+1 (123) 456-7890">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+                    <span class="error-message" id="subjectError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Tell me more about your inquiry..." required></textarea>
+                    <span class="char-count">0/500</span>
+                    <span class="error-message" id="messageError"></span>
+                </div>
+
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="subscribe" name="subscribe">
+                    <label for="subscribe">Subscribe to my newsletter for updates</label>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+                <p class="form-status" id="formStatus"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-intro">Feel free to reach out to me through any of the following:</p>
+            <div class="contact-links">
+                <a href="mailto:your.email@example.com" class="contact-item">📧 Email</a>
+                <a href="https://linkedin.com/in/yourprofile" target="_blank" class="contact-item">💼 LinkedIn</a>
+                <a href="https://github.com/yourprofile" target="_blank" class="contact-item">🐙 GitHub</a>
+                <a href="tel:+1234567890" class="contact-item">📱 Phone</a>
+            </div>
+            <p class="footer-text">&copy; 2024 Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        /* ============================================
+           PORTFOLIO WEBSITE - INTERACTIVE JAVASCRIPT
+           ============================================ */
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const navMenu = document.querySelector('.nav-menu');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    navMenu.classList.remove('active');
+                });
+            });
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        function highlightNavLink() {
+            const sections = document.querySelectorAll('section, header');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').slice(1) === current) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', highlightNavLink);
+
+        function observeElements() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll(
+                '.education-item, .skill-card, .project-card, .hobby-item, .about-text'
+            ).forEach(element => {
+                element.classList.add('fade-in');
+                observer.observe(element);
+            });
+        }
+
+        window.addEventListener('load', observeElements);
+
+        function typewriterEffect() {
+            const tagline = document.querySelector('.tagline');
+            if (!tagline) return;
+
+            const text = tagline.textContent;
+            tagline.textContent = '';
+            let index = 0;
+
+            function type() {
+                if (index < text.length) {
+                    tagline.textContent += text.charAt(index);
+                    index++;
+                    setTimeout(type, 50);
+                }
+            }
+
+            type();
+        }
+
+        window.addEventListener('load', typewriterEffect);
+
+        function animateCounters() {
+            const counters = document.querySelectorAll('.counter');
+
+            counters.forEach(counter => {
+                const target = parseInt(counter.textContent);
+                let current = 0;
+                const increment = target / 100;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        counter.textContent = target;
+                        clearInterval(timer);
+                    } else {
+                        counter.textContent = Math.ceil(current);
+                    }
+                }, 50);
+            });
+        }
+
+        const statsSection = document.querySelector('.projects-section');
+        if (statsSection) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        animateCounters();
+                        observer.unobserve(entry.target);
+                    }
+                });
+            });
+            observer.observe(statsSection);
+        }
+
+        function createBackToTopButton() {
+            const backToTop = document.createElement('button');
+            backToTop.id = 'backToTop';
+            backToTop.innerHTML = '⬆ Top';
+            backToTop.className = 'back-to-top';
+            document.body.appendChild(backToTop);
+
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 300) {
+                    backToTop.style.display = 'block';
+                } else {
+                    backToTop.style.display = 'none';
+                }
+            });
+
+            backToTop.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        }
+
+        window.addEventListener('load', createBackToTopButton);
+
+        function setupContactForm() {
+            const contactForm = document.getElementById('contactForm');
+            if (!contactForm) return;
+
+            const inputs = contactForm.querySelectorAll('input[type="text"], input[type="email"], input[type="tel"], textarea');
+            
+            inputs.forEach(input => {
+                input.addEventListener('blur', () => validateField(input));
+                input.addEventListener('input', () => {
+                    if (input.classList.contains('invalid')) {
+                        validateField(input);
+                    }
+                });
+            });
+
+            const messageInput = document.getElementById('message');
+            if (messageInput) {
+                messageInput.addEventListener('input', () => {
+                    const charCount = messageInput.value.length;
+                    const charCountEl = messageInput.parentElement.querySelector('.char-count');
+                    if (charCountEl) {
+                        charCountEl.textContent = `${charCount}/500`;
+                        if (charCount > 500) {
+                            messageInput.value = messageInput.value.substring(0, 500);
+                            charCountEl.textContent = '500/500';
+                        }
+                    }
+                });
+            }
+
+            contactForm.addEventListener('submit', async function(e) {
+                e.preventDefault();
+
+                let isValid = true;
+                inputs.forEach(input => {
+                    if (!validateField(input)) {
+                        isValid = false;
+                    }
+                });
+
+                if (!isValid) {
+                    showFormStatus('Please fix all errors before submitting.', 'error');
+                    return;
+                }
+
+                const formData = new FormData(this);
+                const data = Object.fromEntries(formData);
+
+                const submitBtn = this.querySelector('.submit-btn');
+                const originalText = submitBtn.textContent;
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Sending...';
+
+                try {
+                    const response = await fetch('/api/contact', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify(data)
+                    });
+
+                    if (response.ok) {
+                        showFormStatus('✓ Message sent successfully! I will get back to you soon.', 'success');
+                        contactForm.reset();
+                        document.querySelector('.char-count').textContent = '0/500';
+                    } else {
+                        showFormStatus('✓ Thank you for your message! Please note: Backend is not configured. I\'ll still receive your message!', 'success');
+                        contactForm.reset();
+                    }
+                } catch (error) {
+                    console.error('Error:', error);
+                    showFormStatus('✗ Failed to send message. Please try again or use the contact links below.', 'error');
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = originalText;
+                }
+            });
+        }
+
+        function validateField(input) {
+            const field = input.id;
+            const value = input.value.trim();
+            const errorEl = document.getElementById(field + 'Error');
+
+            input.classList.remove('valid', 'invalid');
+
+            if (field === 'name') {
+                if (value.length < 2) {
+                    setError(input, errorEl, 'Name must be at least 2 characters long');
+                    return false;
+                }
+            } else if (field === 'email') {
+                const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailPattern.test(value)) {
+                    setError(input, errorEl, 'Please enter a valid email address');
+                    return false;
+                }
+            } else if (field === 'subject') {
+                if (value.length < 3) {
+                    setError(input, errorEl, 'Subject must be at least 3 characters long');
+                    return false;
+                }
+            } else if (field === 'message') {
+                if (value.length < 10) {
+                    setError(input, errorEl, 'Message must be at least 10 characters long');
+                    return false;
+                }
+            }
+
+            input.classList.add('valid');
+            if (errorEl) errorEl.textContent = '';
+            return true;
+        }
+
+        function setError(input, errorEl, message) {
+            input.classList.add('invalid');
+            if (errorEl) errorEl.textContent = message;
+        }
+
+        function showFormStatus(message, type) {
+            const statusEl = document.getElementById('formStatus');
+            if (statusEl) {
+                statusEl.textContent = message;
+                statusEl.className = `form-status ${type}`;
+                
+                if (type === 'success') {
+                    setTimeout(() => {
+                        statusEl.className = 'form-status';
+                        statusEl.textContent = '';
+                    }, 5000);
+                }
+            }
+        }
+
+        window.addEventListener('load', setupContactForm);
+
+        function parallaxEffect() {
+            const hero = document.querySelector('.hero');
+            if (!hero) return;
+
+            window.addEventListener('scroll', () => {
+                const scrolled = window.pageYOffset;
+                hero.style.backgroundPosition = `center ${scrolled * 0.5}px`;
+            });
+        }
+
+        window.addEventListener('load', parallaxEffect);
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'h' || e.key === 'H') {
+                document.querySelector('header').scrollIntoView({ behavior: 'smooth' });
+            }
+
+            if (e.key === 'c' || e.key === 'C') {
+                const contact = document.querySelector('#contact');
+                if (contact) {
+                    contact.scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+        });
+
+        
+        function setupLazyLoading() {
+            const images = document.querySelectorAll('img');
+
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.dataset.src || img.src;
+                        img.classList.add('loaded');
+                        observer.unobserve(img);
+                    }
+                });
+            });
+
+            images.forEach(img => {
+                imageObserver.observe(img);
+            });
+        }
+
+        window.addEventListener('load', setupLazyLoading);
+
+        console.log('%c🚀 Welcome to My Portfolio!', 'color: #3498db; font-size: 20px; font-weight: bold;');
+        console.log('%cThank you for visiting my portfolio website.', 'color: #2c3e50; font-size: 14px;');
+        console.log('%cKeyboard Shortcuts:', 'color: #e74c3c; font-size: 12px; font-weight: bold;');
+        console.log('%cPress H - Go to Home | Press C - Go to Contact | Press D - Toggle Dark Mode', 'color: #7f8c8d; font-size: 11px;');
+
+        function performanceOptimizations() {
+            let ticking = false;
+
+            window.addEventListener('scroll', () => {
+                if (!ticking) {
+                    window.requestAnimationFrame(() => {
+                        highlightNavLink();
+                        ticking = false;
+                    });
+                    ticking = true;
+                }
+            });
+
+            window.addEventListener('load', () => {
+                const perfData = window.performance.timing;
+                const pageLoadTime = perfData.loadEventEnd - perfData.navigationStart;
+                console.log(`%cPage Load Time: ${pageLoadTime}ms`, 'color: #27ae60; font-size: 12px;');
+            });
+        }
+
+        performanceOptimizations();
+
+        function getScrollPosition() {
+            return window.pageYOffset || document.documentElement.scrollTop;
+        }
+
+        function scrollToElement(elementId) {
+            const element = document.getElementById(elementId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        function toggleElement(elementId) {
+            const element = document.getElementById(elementId);
+            if (element) {
+                element.style.display = element.style.display === 'none' ? 'block' : 'none';
+            }
+        }
+
+        window.scrollToElement = scrollToElement;
+        window.toggleElement = toggleElement;
+        window.getScrollPosition = getScrollPosition;
+    </script>
+    
+<script>
+    const page = window.location.pathname.split('/').pop();
+
+    const hero = document.querySelector('.hero');
+    const sections = document.querySelectorAll('section');
+    const footer = document.querySelector('footer');
+
+    // Hide all sections
+    sections.forEach(section => {
+        section.style.display = 'none';
+    });
+
+    footer.style.display = 'none';
+    hero.style.display = 'none';
+
+    // Home page
+    if (page === 'index.html' || page === '') {
+        hero.style.display = 'block';
+    }
+
+    // About page
+    if (page === 'about.html') {
+        document.getElementById('about').style.display = 'block';
+    }
+
+    // Education page
+    if (page === 'education.html') {
+        document.getElementById('education').style.display = 'block';
+    }
+
+    // Skills page
+    if (page === 'skills.html') {
+        document.getElementById('skills').style.display = 'block';
+    }
+
+    // Projects page
+    if (page === 'projects.html') {
+        document.getElementById('projects').style.display = 'block';
+    }
+
+    // Contact page
+    if (page === 'contact.html') {
+        document.querySelector('.contact-form-section').style.display = 'block';
+        footer.style.display = 'block';
+    }
+
+    // Highlight the selected menu
+    document.querySelectorAll('.nav-link').forEach(link => {
+        if (link.getAttribute('href') === page) {
+            link.classList.add('active');
+        }
+    });
+</script>
+ 
+</body>
+</html>
