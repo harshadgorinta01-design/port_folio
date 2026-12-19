@@ -961,19 +961,22 @@
     </style>
 </head>
 <body>
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#home" class="logo">Portfolio</a>
-            <ul class="nav-menu">
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#education" class="nav-link">Education</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
+    
+<!-- Navigation Bar -->
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">Portfolio</a>
+
+        <ul class="nav-menu">
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="education.html" class="nav-link">Education</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
 
     <!-- Hero Section -->
     <header id="home" class="hero">
@@ -1542,5 +1545,60 @@
         window.toggleElement = toggleElement;
         window.getScrollPosition = getScrollPosition;
     </script>
+    
+<script>
+    const page = window.location.pathname.split('/').pop();
+
+    const hero = document.querySelector('.hero');
+    const sections = document.querySelectorAll('section');
+    const footer = document.querySelector('footer');
+
+    // Hide all sections
+    sections.forEach(section => {
+        section.style.display = 'none';
+    });
+
+    footer.style.display = 'none';
+    hero.style.display = 'none';
+
+    // Home page
+    if (page === 'index.html' || page === '') {
+        hero.style.display = 'block';
+    }
+
+    // About page
+    if (page === 'about.html') {
+        document.getElementById('about').style.display = 'block';
+    }
+
+    // Education page
+    if (page === 'education.html') {
+        document.getElementById('education').style.display = 'block';
+    }
+
+    // Skills page
+    if (page === 'skills.html') {
+        document.getElementById('skills').style.display = 'block';
+    }
+
+    // Projects page
+    if (page === 'projects.html') {
+        document.getElementById('projects').style.display = 'block';
+    }
+
+    // Contact page
+    if (page === 'contact.html') {
+        document.querySelector('.contact-form-section').style.display = 'block';
+        footer.style.display = 'block';
+    }
+
+    // Highlight the selected menu
+    document.querySelectorAll('.nav-link').forEach(link => {
+        if (link.getAttribute('href') === page) {
+            link.classList.add('active');
+        }
+    });
+</script>
+ 
 </body>
 </html>
