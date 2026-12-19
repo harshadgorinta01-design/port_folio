@@ -979,8 +979,8 @@
     <header id="home" class="hero">
         <div class="hero-content">
             <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile-img">
-            <h1>Welcome to My Portfolio</h1>
-            <p class="tagline">Web Developer | Full Stack Developer | Problem Solver</p>
+            <h1><h1>Hi, I'm Harshad Gorinta</h1></h1>
+            <p class="tagline">CSE Student | Web Developer | Python Developer</p>
         </div>
     </header>
 
@@ -1471,37 +1471,7 @@
             }
         });
 
-        function setupDarkModeToggle() {
-            const darkModeToggle = document.createElement('button');
-            darkModeToggle.id = 'darkModeToggle';
-            darkModeToggle.innerHTML = '🌙';
-            darkModeToggle.className = 'dark-mode-toggle';
-            darkModeToggle.title = 'Toggle Dark Mode (Press D)';
-
-            document.body.appendChild(darkModeToggle);
-
-            const isDarkMode = localStorage.getItem('darkMode') === 'true';
-            if (isDarkMode) {
-                document.body.classList.add('dark-mode');
-                darkModeToggle.innerHTML = '☀️';
-            }
-
-            darkModeToggle.addEventListener('click', () => {
-                document.body.classList.toggle('dark-mode');
-                const isDark = document.body.classList.contains('dark-mode');
-                localStorage.setItem('darkMode', isDark);
-                darkModeToggle.innerHTML = isDark ? '☀️' : '🌙';
-            });
-
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'd' || e.key === 'D') {
-                    darkModeToggle.click();
-                }
-            });
-        }
-
-        window.addEventListener('load', setupDarkModeToggle);
-
+        
         function setupLazyLoading() {
             const images = document.querySelectorAll('img');
 
