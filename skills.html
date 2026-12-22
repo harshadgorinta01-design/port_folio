@@ -958,6 +958,77 @@
 .dark-mode-toggle {
     display: none;
 }
+        /* Professional Skills Section */
+
+.skills-section {
+    background: linear-gradient(
+        135deg, #0a0014, #171323, #101827
+    );
+    padding: 60px 20px;
+}
+
+.skills-intro {
+    text-align: center;
+    color: #d8c7ef;
+    margin-bottom: 35px;
+}
+
+.new-skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.new-skill-card {
+    background: #1b1b29;
+    border: 1px solid #9333ea;
+    border-radius: 18px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.new-skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px
+        rgba(147, 51, 234, 0.25);
+}
+
+.new-skill-card h3 {
+    color: #e9d5ff;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.skill-tags span {
+    background: #252333;
+    color: #ffffff;
+    border: 1px solid #625477;
+    border-radius: 10px;
+    padding: 10px 16px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.skill-tags span:hover {
+    background: #9333ea;
+    border-color: #c084fc;
+}
+
+@media (max-width: 768px) {
+    .new-skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
     </style>
 </head>
 <body>
