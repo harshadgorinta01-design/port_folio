@@ -1,240 +1,288 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <!-- Meta Tags for SEO & Accessibility -->
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Personal portfolio website showcasing professional skills, projects, and experience. Explore my work in web development, full-stack applications, and innovative solutions.">
-    <meta name="keywords" content="portfolio, developer, web development, full-stack, HTML, CSS, JavaScript, Java, SQL">
-    <meta name="author" content="Harshad Gorinta">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Gorinta Harshad | Web Developer</title>
+
+    <meta name="description"
+          content="Portfolio of Gorinta Harshad, CSE student
+          and web developer.">
+
+    <meta name="author" content="Gorinta Harshad">
     <meta name="robots" content="index, follow">
 
-    <!-- Open Graph Tags for Social Media -->
-    <meta property="og:title" content="Personal Portfolio - Web Developer">
-    <meta property="og:description" content="Explore my professional portfolio and projects">
-    <meta property="og:image" content="https://via.placeholder.com/1200x630">
-    <meta property="og:url" content="https://yourportfolio.com">
+    <!-- Social Media Meta Tags -->
+    <meta property="og:title"
+          content="Gorinta Harshad | Portfolio">
+
+    <meta property="og:description"
+          content="Explore my skills and web development projects.">
+
     <meta property="og:type" content="website">
 
-    <!-- Twitter Card Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Personal Portfolio">
-    <meta name="twitter:description" content="Explore my professional portfolio and projects">
-    <meta name="twitter:image" content="https://via.placeholder.com/1200x630">
+    <meta property="og:url"
+          content="https://harshadgorinta01-design.github.io/port_folio/">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" href="assets/favicon.svg"
+          type="image/svg+xml">
 
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://yourportfolio.com">
+    <link rel="canonical"
+          href="https://harshadgorinta01-design.github.io/port_folio/">
 
     <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
 
-    <title>Personal Portfolio - Web Developer &amp; Full Stack Developer</title>
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com" crossorigin>
 
-    <!-- External Stylesheet -->
-    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Dark and Light Mode -->
+    <script>
+        document.documentElement.dataset.theme =
+        localStorage.getItem('theme') || 'dark';
+    </script>
 </head>
-<body>
+
+<body data-nav="index.html">
+
     <!-- Navigation Bar -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#home" class="logo">Portfolio</a>
+    <div id="site-header"></div>
 
-            <ul class="nav-menu">
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#education" class="nav-link">Education</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
+    <main id="main">
 
-    <!-- Hero Section -->
-    <header id="home" class="hero">
-        <div class="hero-content">
-            <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile-img">
-            <h1>Hi, I'm Harshad Gorinta</h1>
-            <p class="tagline">CSE Student | Web Developer | Python Developer</p>
-        </div>
-    </header>
+        <!-- Hero Section -->
+        <header class="hero">
 
-    <!-- About Section -->
-    <section id="about" class="section about-section">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <p class="about-text">
-                I'm a passionate developer with expertise in web development, full-stack applications,
-                and problem-solving. I enjoy building user-friendly applications and continuously learning
-                new technologies to enhance my skills.
-            </p>
-        </div>
-    </section>
+            <div class="hero-content">
 
-    <!-- Education Section -->
-    <section id="education" class="section education-section">
-        <div class="container">
-            <h2 class="section-title">Education</h2>
-            <div class="education-list">
-                <div class="education-item">
-                    <h3>Bachelor of Engineering</h3>
-                    <p class="education-detail"><strong>GPA:</strong> 7.5/10</p>
-                    <p class="education-detail"><strong>Field:</strong> Computer Science</p>
+                <img id="profileImg"
+                     class="profile-img"
+                     alt="Portrait of Gorinta Harshad"
+                     width="150"
+                     height="150">
+
+                <h1>Hi, I'm Harshad Gorinta</h1>
+
+                <p class="tagline">
+                    <span id="typed"></span>
+                    <span class="cursor">|</span>
+                </p>
+
+                <p class="intro">
+                    I am a Computer Science student
+                    passionate about web development,
+                    Python programming and building
+                    real-world applications.
+                </p>
+
+                <div class="btns">
+
+                    <a class="btn" href="projects.html">
+                        View Projects
+                    </a>
+
+                    <a class="btn outline" href="contact.html">
+                        Contact Me
+                    </a>
+
+                    <a class="btn outline"
+                       href="assets/Harshad_Gorinta_Resume.pdf"
+                       download>
+                        Download Resume
+                    </a>
+
                 </div>
-                <div class="education-item">
-                    <h3>Inter</h3>
-                    <p class="education-detail"><strong>Percentage:</strong> 75%</p>
-                </div>
-                <div class="education-item">
-                    <h3>10<sup>th</sup> Grade</h3>
-                    <p class="education-detail"><strong>CGPA:</strong> 10/10</p>
-                </div>
+
             </div>
+
+        </header>
+
+        <!-- Currently Working Section -->
+        <div class="strip">
+            Currently working on:
+            <span id="now"></span>
         </div>
-    </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section skills-section">
-        <div class="container">
-            <h2 class="section-title">Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <h3>Frontend</h3>
-                    <ul>
-                        <li>HTML</li>
-                        <li>CSS</li>
-                        <li>JavaScript</li>
-                    </ul>
-                </div>
-                <div class="skill-card">
-                    <h3>Backend</h3>
-                    <ul>
-                        <li>Java</li>
-                        <li>SQL</li>
-                        <li>Database Design</li>
-                    </ul>
-                </div>
-                <div class="skill-card">
-                    <h3>Tools &amp; Platforms</h3>
-                    <ul>
-                        <li>Git</li>
-                        <li>VS Code</li>
-                        <li>Databases</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+        <!-- Statistics Section -->
+        <section class="section">
 
-    <!-- Projects Section -->
-    <section id="projects" class="section projects-section">
-        <div class="container">
-            <h2 class="section-title">Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <h3>Project 1</h3>
-                    <p>Description of your first project. Mention the technologies used and key features.</p>
-                    <p class="project-tech"><strong>Tech:</strong> HTML, CSS, JavaScript</p>
-                </div>
-                <div class="project-card">
-                    <h3>Project 2</h3>
-                    <p>Description of your second project. Highlight your contributions and impact.</p>
-                    <p class="project-tech"><strong>Tech:</strong> Java, SQL, Backend</p>
-                </div>
-                <div class="project-card">
-                    <h3>Project 3</h3>
-                    <p>Description of your third project. Focus on problem-solving and innovation.</p>
-                    <p class="project-tech"><strong>Tech:</strong> Full Stack Development</p>
-                </div>
-            </div>
-        </div>
-    </section>
+            <div class="container">
 
-    <!-- Hobbies Section -->
-    <section class="section hobbies-section">
-        <div class="container">
-            <h2 class="section-title">Hobbies &amp; Interests</h2>
-            <div class="hobbies-list">
-                <div class="hobby-item">Listening to Music</div>
-                <div class="hobby-item">Watching Movies</div>
-                <div class="hobby-item">Coding &amp; Learning</div>
-                <div class="hobby-item">Exploring New Technologies</div>
-            </div>
-        </div>
-    </section>
+                <div class="stats">
 
-    <!-- Contact Form Section -->
-    <section class="section contact-form-section">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <p class="form-intro">Have a question or want to work together? Fill out the form below and I'll get back to you as soon as possible.</p>
-
-            <form class="contact-form" id="contactForm" name="contactForm" method="POST" novalidate>
-                <div class="form-group">
-                    <label for="name">Full Name *</label>
-                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
-                    <span class="error-message" id="nameError"></span>
-                </div>
-
-                <div class="form-row">
-                    <div class="form-group">
-                        <label for="email">Email Address *</label>
-                        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
-                        <span class="error-message" id="emailError"></span>
+                    <div class="stat">
+                        <b data-count="3"
+                           data-suffix="+">0</b>
+                        Projects
                     </div>
 
-                    <div class="form-group">
-                        <label for="phone">Phone Number (Optional)</label>
-                        <input type="tel" id="phone" name="phone" placeholder="+1 (123) 456-7890">
+                    <div class="stat">
+                        <b data-count="12"
+                           data-suffix="+">0</b>
+                        Technologies
                     </div>
+
                 </div>
 
-                <div class="form-group">
-                    <label for="subject">Subject *</label>
-                    <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
-                    <span class="error-message" id="subjectError"></span>
-                </div>
-
-                <div class="form-group">
-                    <label for="message">Message *</label>
-                    <textarea id="message" name="message" rows="6" maxlength="500" placeholder="Tell me more about your inquiry..." required></textarea>
-                    <span class="char-count" id="charCount">0/500</span>
-                    <span class="error-message" id="messageError"></span>
-                </div>
-
-                <div class="form-group checkbox">
-                    <input type="checkbox" id="subscribe" name="subscribe">
-                    <label for="subscribe">Subscribe to my newsletter for updates</label>
-                </div>
-
-                <button type="submit" class="submit-btn">Send Message</button>
-                <p class="form-status" id="formStatus"></p>
-            </form>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <footer id="contact" class="footer">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <p class="contact-intro">Feel free to reach out to me through any of the following:</p>
-            <div class="contact-links">
-                <a href="mailto:your.email@example.com" class="contact-item">Email</a>
-                <a href="https://github.com/yourhandle" target="_blank" rel="noopener noreferrer" class="contact-item">GitHub</a>
-                <a href="https://linkedin.com/in/yourhandle" target="_blank" rel="noopener noreferrer" class="contact-item">LinkedIn</a>
             </div>
-            <p class="footer-text">&copy; 2026 Harshad Gorinta. All rights reserved.</p>
-        </div>
-    </footer>
+
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section alt">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    Skill Highlights
+                </h2>
+
+                <div class="badges" id="badges"></div>
+
+                <div class="btns">
+
+                    <a class="btn outline" href="skills.html">
+                        Explore All Skills
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Featured Projects -->
+        <section class="section">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    Featured Projects
+                </h2>
+
+                <div class="grid" id="featured"></div>
+
+                <div class="btns">
+
+                    <a class="btn" href="projects.html">
+                        See All Projects
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- GitHub Activity -->
+        <section class="section alt">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    GitHub Activity
+                </h2>
+
+                <p class="center">
+                    My GitHub Contribution Graph
+                </p>
+
+                <img id="ghChart"
+                     class="ghimg"
+                     alt="GitHub contribution chart"
+                     loading="lazy">
+
+            </div>
+
+        </section>
+
+        <!-- Latest Blog Posts -->
+        <section class="section">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    Latest Posts
+                </h2>
+
+                <div class="grid" id="latestPosts"></div>
+
+                <div class="btns">
+
+                    <a class="btn outline" href="blog.html">
+                        Explore Blog
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section alt">
+
+            <div class="container">
+
+                <h2 class="section-title">
+                    Testimonials
+                </h2>
+
+                <div class="t-slider" id="testimonials"></div>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section">
+
+            <div class="container center">
+
+                <h2 class="section-title">
+                    Let's Work Together
+                </h2>
+
+                <div class="btns">
+
+                    <a class="btn" href="contact.html">
+                        Get In Touch
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <div id="site-footer"></div>
 
     <!-- Back to Top Button -->
-    <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top">↑ Top</button>
+    <button type="button"
+            id="backToTop"
+            class="back-to-top"
+            aria-label="Back to top">
+        ↑ Top
+    </button>
 
     <!-- External JavaScript -->
-    <script src="script.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+
 </body>
 </html>
