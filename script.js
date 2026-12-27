@@ -8,7 +8,7 @@
     const formStatus = document.getElementById('formStatus');
     const backToTopBtn = document.getElementById('backToTop');
     const navLinks = document.querySelectorAll('.nav-link');
-    const sections = document.querySelectorAll('section[id], header[id]');
+    
 
     // Character counter for message textarea
     if (messageInput && charCount) {
@@ -67,41 +67,41 @@
             const submitBtn = contactForm.querySelector('.submit-btn');
             if (submitBtn) submitBtn.disabled = true;
 
-            // Replace this block with fetch() to a backend or Formspree endpoint
-            formStatus.textContent = 'Message validated locally. Connect a backend endpoint to send emails.';
-            formStatus.classList.add('success');
-            contactForm.reset();
-            if (charCount) charCount.textContent = '0/500';
-            if (submitBtn) submitBtn.disabled = false;
-        });
-    }
+           formStatus.textContent =
+    'Contact form is not connected yet. Please contact me by email.';
 
-    // Back-to-top visibility and active nav link highlighting
-    const onScroll = () => {
-        if (backToTopBtn) {
-            backToTopBtn.classList.toggle('visible', window.scrollY > 300);
-        }
+formStatus.classList.add('error');
 
-        let currentId = '';
-        sections.forEach((section) => {
-            const top = section.offsetTop - 120;
-            if (window.scrollY >= top) {
-                currentId = section.id;
-            }
-        });
+if (submitBtn) {
+    submitBtn.disabled = false;
+}
 
-        navLinks.forEach((link) => {
-            const href = link.getAttribute('href') || '';
-            link.classList.toggle('active', href === `#${currentId}`);
-        });
-    };
-
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-
+   // Back-to-top visibility
+const onScroll = () => {
     if (backToTopBtn) {
-        backToTopBtn.addEventListener('click', () => {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
+        backToTopBtn.classList.toggle(
+            'visible',
+            window.scrollY > 300
+        );
     }
-})();
+};
+
+window.addEventListener('scroll', onScroll, {
+    passive: true
+});
+
+onScroll();
+
+// Active navigation for multiple pages
+const currentPage = window.location.pathname
+    .split('/')
+    .pop() || 'index.html';
+
+navLinks.forEach((link) => {
+    const href = link.getAttribute('href');
+
+    link.classList.toggle(
+        'active',
+        href === currentPage
+    );
+});
