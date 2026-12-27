@@ -45,8 +45,8 @@
             <p>Web Developer &amp; Full Stack Developer</p>
             <div class="socials">
               <a href="https://github.com/harshadgorinta01-design" target="_blank" rel="noopener">GitHub</a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
-              <a href="contact.html">Email</a>
+              <a href="https://www.linkedin.com/in/gorinta-harshad/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:23q71a0545@aietta.ac.in">Email</a>
             </div>
           </div>
           <div>
@@ -330,7 +330,7 @@
 
       if (formStatus) {
         formStatus.textContent =
-          'Contact form is not connected yet. Please contact me by email.';
+          'Contact form is not connected yet. Please email me at 23q71a0545@aietta.ac.in.';
       }
     });
   }
